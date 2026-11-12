@@ -3,12 +3,42 @@ title: "CEF Dy — Project Control"
 type: project_control
 project_id: CEF-Dy
 status: active
-version: "5.1"
-updated: 2026-10-13
+version: "5.2"
+updated: 2026-11-12
 control_chat: "00 - Project Control"
 ---
 
 # CEF Dy — Project Control
+
+## Current CEF-fit control checkpoint (2026-11-12)
+
+The manuscript-oriented 10 K Cs15 run is closed as an **exploratory diagnostic
+episode**. Its 56 retained candidates are not treated as an exhaustive or preferred
+physical solution set.
+
+Current decisions:
+
+- keep exchange outside the baseline fit; use it later only to estimate/explain
+  residual discrepancies;
+- do not continue the previously proposed literature-energy gate;
+- do not use literature CEF energies, published Blm, g tensors or M(H) as hidden
+  fitting targets; reserve them primarily for independent validation;
+- allow broad literature-informed parameter magnitudes only as disclosed search
+  domains, preferably anchored by structure/PCM rather than target-compound answers;
+- before any new global fit, build a reviewed symmetry/single-ion constraint map
+  and a TAIPAN observability/non-detection map;
+- after those maps are fixed, re-open bare/effective point-charge baselines and
+  bounded CrysFieldExplorer searches; direct Cs15 refinement follows only for
+  promising families;
+- final acceptance may contain 1–3 solution families. A unique optimizer minimum is
+  not required.
+
+The immediate scientific successor is therefore **constraint mapping**, not another
+exchange scan or extended CMA-ES run.
+
+Detailed rationale and stopping criteria:
+[CEF_FIT_STRATEGY_REBASELINE_2026-11-12](../04_Results/ManuscriptCEF/CEF_FIT_STRATEGY_REBASELINE_2026-11-12.md).
+
 
 ## Current Project Control checkpoint (2026-10-13)
 
