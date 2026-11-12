@@ -3,12 +3,42 @@ title: "DyFeO3 — Project State"
 type: project_state
 project_id: CEF-Dy
 status: active
-version: "5.1"
-updated: 2026-10-12
+version: "5.2"
+updated: 2026-11-12
 review_status: working
 ---
 
 # DyFeO3 — Project State
+
+## Exploratory CEF checkpoint (2026-11-12)
+
+The user-executed 10 K Cs15 search and downstream diagnostics are retained as an
+**exploratory landscape study**, not as final CEF inference. No current candidate
+is promoted to an accepted `B_l^m` set.
+
+Key results:
+
+- 56 retained candidates demonstrate substantial non-uniqueness of the present
+  INS-only objective.
+- Frozen M(H), g-tensor/wavefunction analysis and independent McPhase checks are
+  useful discriminants, but do not validate a final family.
+- The shortlisted D6/D7 representatives predict a strong low-energy CEF signal in
+  BF-002 that is not seen in the frozen-background diagnostic. This is a material
+  model mismatch, not yet a calibrated statistical exclusion.
+- A simple uniform effective exchange term along b does not rescue that mismatch
+  while preserving the 18–20 meV feature; exchange remains deferred.
+- Literature CEF energies/Blm/magnetic observables are reserved primarily for
+  post-fit validation, not inserted as hidden targets.
+
+The next global search is **not authorized by this checkpoint**. First construct:
+(1) a symmetry/single-ion constraint map and (2) a TAIPAN observability map.
+Only then re-open PCM/effective-charge and bounded CrysFieldExplorer searches.
+The current 56-candidate ensemble remains a diagnostic benchmark, not a privileged
+search space.
+
+Detailed strategy and stopping criteria:
+[CEF_FIT_STRATEGY_REBASELINE_2026-11-12](../04_Results/ManuscriptCEF/CEF_FIT_STRATEGY_REBASELINE_2026-11-12.md).
+
 
 ## Science-first update (2026-10-12)
 
