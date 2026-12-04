@@ -47,6 +47,9 @@ verified logical dataset identity
 
 ## Индекс directory checkpoints
 
+- [November diagnostic checkpoint](CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md) —
+  retrospective inventory and re-entry; physical acceptance pending.
+
 - [`ORCH-M1B-RELIABILITY-REBUILD-001`](ORCH-M1B-RELIABILITY-REBUILD-001/) —
   historical M1b implementation, deployment and recovery evidence.
 - [`ORCH-M2-DATAFLOW-00-FANIN-CLOSURE-001`](ORCH-M2-DATAFLOW-00-FANIN-CLOSURE-001/) —

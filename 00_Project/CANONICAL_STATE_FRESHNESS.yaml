@@ -1,8 +1,8 @@
 schema_version: 1
 record_id: CANONICAL-STATE-FRESHNESS-2026-10-13-001
 status: CURRENT_WITH_SCOPED_DEBT
-assessed_at: '2026-10-13'
-assessed_head: 45fcf89f5a2571d534da6cf3f70018d3de620d7e
+assessed_at: '2026-12-04'
+assessed_head: 19dcfdd63c76ea9becc045cc5708bc98f335420b
 authority: PROJECT_CONTROL
 purpose: >
   Bind fresh re-entry to the exact canonical input HEAD while exposing scoped
@@ -35,29 +35,36 @@ layers:
       holdout: unauthorized
       taipan_18_247_meV: candidate_with_magnetic_caveat_only
     note: >
-      Issues #65-#67 published operational RESULT previews at this exact HEAD.
+      Issues #65-#67 published operational RESULT previews on the October baseline.
       They await Project Control review and do not establish LEVEL_3/LEVEL_4,
       promote 18.247 meV, activate exchange, or authorize new execution.
+      November diagnostics do not amend accepted Stage03R r2 or establish
+      accepted CFP, interval coverage, independent confirmation, or clean Run All.
   project_control:
     status: CURRENT_WITH_SCOPED_DEBT
     note: >
-      The re-entry repair is current to the assessed HEAD and includes the
-      bounded 2026-10-13 timer recovery and RESULT-publication observations.
-      Prior R2 candidates remain noncanonical and are not imported here.
+      The assessed input includes the November experimental-validation priority
+      in PROJECT_CONTROL section 12.1. The diagnostic checkpoint and local
+      execution policy do not authorize new scientific operations. W02 Phase B
+      is only the existing conditional retrospective exception under its frozen
+      plan; no general holdout access. Prior R2 candidates are not imported.
   infrastructure:
     status: CURRENT_WITH_SCOPED_DEBT
     note: >
-      Science-first freeze is active. A silent timer stall was detected and
+      Science-first freeze is active. In the recorded October recovery, a silent timer stall was detected and
       bounded recovery passed. At least three later automatic cycles exited 0,
       NextElapse is finite, and SQLite/WAL has no RUNNING tasks, leases, or
       orphans. Autonomy is PARTIAL/DEGRADED: no longer STALLED, not PROVEN.
       #68 remains noncanonical/not deployed; #70 implementation, email, live
-      acceptance, and the 24-hour soak are not accepted or deployed.
+      acceptance, and the 24-hour soak are not accepted or deployed on the
+      available record. No fresh production probe was performed here.
   literature_and_supporting_knowledge:
     status: CURRENT_WITH_UNMATERIALIZED_SUPPORT
     note: >
       Issue #67 recovered no new primary full text and authorizes no new
-      DyFeO3 claim. Existing unresolved provenance boundaries remain in force.
+      DyFeO3 claim. Later source-index and corpus review is reported, with
+      local custody and exact leaf verification outstanding. No source
+      allocation or automatic materialization was performed.
 
 science_first_result_previews:
   authority: operational_evidence_only_pending_project_control_review
@@ -144,6 +151,10 @@ materialization_debt:
     decision_changing: false
 
 known_gaps:
+  - November diagnostics remain outside accepted scientific evidence
+  - user-local snapshot and independent backup require verification receipts
+  - literature materialization requires separate provenance review and dry-run
+  - clean Run All and new representative cross-program verification remain pending
   - exact #68 implementation remains outside this refresh branch and is not canonical or deployed
   - scientific RESULT-to-successor production behavior is not live-proven
   - outbound email fallback is not production-accepted

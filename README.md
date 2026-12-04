@@ -4,8 +4,8 @@ type: project_index
 project_id: CEF-Dy
 status: active
 schema_version: "2.2"
-version: "5.3"
-updated: 2026-10-13
+version: "5.4"
+updated: 2026-12-04
 language_content: ru
 language_metadata: en
 ---
@@ -26,8 +26,8 @@ ChatGPT используется как рабочий научный интер
 
 ## Текущее canonical re-entry
 
-Canonical input HEAD для этого current-state repair:
-`45fcf89f5a2571d534da6cf3f70018d3de620d7e`. Точная оценка актуальности и
+Assessed canonical input HEAD (не SHA этого документа):
+`19dcfdd63c76ea9becc045cc5708bc98f335420b`. Точная оценка актуальности и
 scoped debt находится в
 [CANONICAL_STATE_FRESHNESS](00_Project/CANONICAL_STATE_FRESHNESS.yaml), а
 полный read-only audit — в
@@ -35,14 +35,18 @@ scoped debt находится в
 а проверенный operational delta за 2026-10-13 — в
 [CURRENT-STATE REFRESH](02_Work_Checkpoints/CEF-WKB-CURRENT-STATE-REFRESH-2026-10-13/REFRESH_REPORT.md).
 
+[November diagnostic checkpoint](02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md)
+фиксирует ретроспективную работу без scientific promotion. Длительные расчёты
+выполняет пользователь локально по проверенной инструкции; см.
+[Project Control](00_Project/PROJECT_CONTROL.md). Backup и чистый Run All
+не подтверждены.
+
 Science-first режим активен. Issues #65–#67 завершили выполнение и
 опубликовали operational RESULT, но эти RESULT ожидают Project Control review
-и не являются автоматически `ACCEPTED` scientific truth. Autonomy остаётся
-`PARTIAL/DEGRADED`: timer silent stall обнаружен и bounded recovery прошёл;
-после recovery минимум три automatic cycles завершились `exit=0`, timer снова
-имеет конечный `NextElapse`, SQLite/WAL healthy. Это означает `not STALLED`, но
-не `PROVEN`: #68 всё ещё noncanonical/not deployed, а #70 implementation, live
-acceptance, email fallback и 24-hour unattended soak не приняты/deployed.
+и не являются автоматически `ACCEPTED` scientific truth. Октябрьский operational
+record фиксирует `PARTIAL/DEGRADED`, успешный bounded recovery и последующие
+automatic cycles; это не новый production probe. Приёмка и deployment #68/#70,
+email fallback и 24-hour unattended soak этим checkpoint не подтверждаются.
 
 
 ## Научная задача
@@ -72,7 +76,7 @@ CEF-гамильтониан содержит 15 независимых пара
 
 **Текущий этап.** `M03R` -- Stage03R - compatibility и sensitivity bridge (`LEVEL_2_established_LEVEL_3_blocked`).
 
-**Текущий научный вопрос.** Какие выводы из опубликованных operational RESULT #65-#67 выдержат Project Control review и какой один bounded scientific successor оправдан, при сохранении unresolved TAIPAN resolution/acceptance и intensity-scale bridge?
+**Текущий научный вопрос.** Какие независимые экспериментальные проверки различают рабочие CEF-кандидаты при unresolved TAIPAN resolution/acceptance и intensity-scale bridge? Review operational RESULT #65-#67 остаётся открытым; November diagnostics не заменяют его и не меняют научную границу.
 
 **Stage03R.** [`STAGE03R-INFERENCE-SPEC`](03_Protocols/STAGE03R_INFERENCE_SPEC_V1_0.md) и [`STAGE03R-IMPLEMENTATION-SPEC`](03_Protocols/STAGE03R_IMPLEMENTATION_SPEC_V1_0.md) заморожены; implementation имеет статус `accepted`; Stage03R scientific execution не авторизована.
 
@@ -107,7 +111,7 @@ CEF-гамильтониан содержит 15 независимых пара
 
 **Происхождение B-001.** [Научное рецензирование B-001](04_Results/Stage02R/W02-02R-B-001/SCIENTIFIC_REVIEW.md); [Замороженный каталог BF](04_Results/Stage02R/W02-02R-B-001/blind_feature_catalogue.yaml); [Контрольная запись B-001](02_Work_Checkpoints/W02-02R-B-001.md); [R-012](00_Project/RESULT_REGISTER.yaml); [EV-007](00_Project/EVIDENCE_REGISTER.yaml); [Активная замороженная спецификация C-001 v1.1](03_Protocols/STAGE02R_T02R05_C001_V1_1_CONFIRMATORY_MODEL_PREPARATION_SPEC.md); [canonical commit `21506b7`](https://github.com/oregu93/cef-dy/commit/21506b7df9eb8dc4b340aa6e19eb720e07329e8d).
 
-**Метаданные обновлены:** `2026-10-13`.
+**Метаданные обновлены:** `2026-12-04`.
 <!-- AUTO:README_STATUS:END -->
 
 

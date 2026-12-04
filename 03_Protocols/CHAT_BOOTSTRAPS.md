@@ -2,8 +2,8 @@
 title: "CEF Dy — вводные промпты для чатов"
 type: protocol
 status: active
-version: "3.6"
-updated: 2026-10-03
+version: "3.7"
+updated: 2026-12-04
 ---
 
 # Вводные промпты для чатов проекта
@@ -56,6 +56,23 @@ Rules:
 
 This gate is fail-closed for relevant consequential work and is additive to all
 existing scientific, provenance, raw/holdout, and execution boundaries.
+
+## Local numerical execution rule (all lanes)
+
+Work chats prepare and review code, notebooks and manifests, and may run
+bounded technical QA only. Long numerical jobs MUST be user-launched in local
+VS Code with a documented Python CLI or explicitly invoked notebook. Package
+the preflight, immutable inputs/configuration, deterministic seeds, resource
+caps, controlled stop/resume, checkpoints, logs and final report. Default
+notebooks replay outputs; no heavy Run All by default. A local run must not
+depend on ongoing chat or API calls.
+
+Track INSTRUCTED, CODE_READY, USER_LAUNCHED, FINISHED and REVIEWED separately.
+Do not report running or USER_LAUNCHED without a local execution receipt.
+Completion is not scientific acceptance. Any conflicting execution wording
+below is subordinate to this rule. The previously granted W02 Phase B
+retrospective exception remains conditional on its frozen plan and verified
+inputs; it is neither a general holdout release nor independent confirmation.
 
 
 Bootstrap prompts задают устойчивые роли и ограничения.

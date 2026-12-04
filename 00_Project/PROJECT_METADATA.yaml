@@ -1,16 +1,31 @@
 project_id: CEF-Dy
 project_status: active
 schema_version: '2.2'
-updated: '2026-10-13'
+updated: '2026-12-04'
 
 canonical_state_freshness:
   status: CURRENT_WITH_SCOPED_DEBT
-  assessed_at: '2026-10-13'
-  assessed_head: 45fcf89f5a2571d534da6cf3f70018d3de620d7e
+  assessed_at: '2026-12-04'
+  assessed_head: 19dcfdd63c76ea9becc045cc5708bc98f335420b
   record_path: 00_Project/CANONICAL_STATE_FRESHNESS.yaml
   consequential_task_policy: fail_closed_when_relevant_state_is_stale
   exact_reviewed_delta_bundle_exception: allowed_only_when_identity_and_hash_bound
   user_action_required: false
+
+november_diagnostic_checkpoint:
+  path: 02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md
+  status: DIAGNOSTIC_PHYSICAL_ACCEPTANCE_PENDING
+  review_scope: inventory_and_identity_only
+  clean_run_all_established: false
+  independent_backup_verified: false
+  scientific_boundary_effect: NONE
+
+local_execution_policy:
+  long_numerical_jobs: USER_LOCAL_VS_CODE
+  work_chats: PREPARATION_AND_BOUNDED_QA_ONLY
+  lifecycle_states: [INSTRUCTED, CODE_READY, USER_LAUNCHED, FINISHED, REVIEWED]
+  user_launched_requires_local_receipt: true
+  phase_b_holdout_scope: RETROSPECTIVE_FROZEN_PLAN_EXCEPTION_ONLY
 
 science_first_operating_state:
   policy: ACTIVE
@@ -137,9 +152,10 @@ scientific_facade:
     stage03d_reopened: false
     scientific_execution_authorized: false
   current_scientific_question: >
-    Какие выводы из опубликованных operational RESULT #65-#67 выдержат
-    Project Control review и какой один bounded scientific successor оправдан,
-    при сохранении unresolved TAIPAN resolution/acceptance и intensity-scale bridge?
+    Какие независимые экспериментальные проверки различают рабочие CEF-кандидаты
+    при unresolved TAIPAN resolution/acceptance и intensity-scale bridge?
+    Review operational RESULT #65-#67 остаётся открытым; November diagnostics
+    не заменяют его и не меняют научную границу.
   stage02r_purpose: >
     Stage 02R формирует независимый от CEF-модели слой экспериментальных
     свидетельств до нового цикла физического назначения и CEF-моделирования.
@@ -657,7 +673,8 @@ control:
     Structure-A PAUSED; Stage03D suspended; exchange и 54-55 meV DEFERRED.
     #65/#66/#67 SUCCEEDED и опубликовали operational RESULT, но все три результата
     ожидают Project Control review и не повышены до ACCEPTED scientific truth.
-    Science-first infrastructure freeze активен.
+    Science-first infrastructure freeze активен. November checkpoint
+    фиксирует диагностику и provenance без scientific promotion.
   why: >-
     Quantitative forward comparison BLOCKED до experiment-specific TAIPAN
     resolution/acceptance и intensity-scale bridge. LEVEL_2 sensitivity не является
@@ -669,9 +686,10 @@ control:
     Review #65/#66/#67, затем продолжать только bounded science-first ветви.
     #68 имеет local noncanonical implementation candidate, но не canonical и не
     deployed; его semantic RESULT READY_FOR_WKB_R1_IMPLEMENTATION не является
-    deployment proof. Timer silent stall был boundedly recovered, после чего
-    минимум три automatic cycles завершились exit=0; autonomy остаётся
-    PARTIAL/DEGRADED, не STALLED и не PROVEN. Email fallback и live acceptance
+    deployment proof. Октябрьский operational record фиксирует bounded timer
+    recovery и минимум три automatic cycles с exit=0; последний записанный
+    autonomy verdict PARTIAL/DEGRADED, не STALLED и не PROVEN. Это не новая
+    проверка production. Email fallback и live acceptance
     #70 не приняты production, 24-hour unattended soak не выполнен. Запрос ANSTO
     остаётся awaiting_response; McStas/RESTRAX production не авторизована.
   next_work_job: null

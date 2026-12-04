@@ -2,7 +2,7 @@
 title: "CEF Dy — Research Logbook"
 type: logbook_index
 status: active
-updated: 2026-10-12
+updated: 2026-12-04
 format: hybrid
 ---
 
@@ -36,6 +36,7 @@ paused; McStas/RESTRAX production unauthorized.
 | 2026-09-04 | [`LOG-2026-09-04-01`](entries/2026/2026-09-04_Stage02R-B001-blind-catalogue.md) | Stage 02R B-001 — слепой каталог BF | Восемь BF в режиме `monitor_controlled`, все Tier-1; результат принят с ограничениями, физическое назначение не выполнялось. |
 | 2026-09-14 | [`LOG-2026-09-14-01`](entries/2026/2026-09-14_DyFeO3-XRD-campaign-recovery.md) | Восстановление DyFeO3 powder-XRD campaign | Восемь уникальных raw acquisitions и historical FullProf provenance нормализованы в private repo; historical structures не повышены до final authority. |
 | 2026-10-12 | [`CEF-WKB-CANONICAL-AUDIT-RECOVERY-2026-10-12`](../02_Work_Checkpoints/CEF-WKB-CANONICAL-AUDIT-RECOVERY-2026-10-12/AUDIT_REPORT.md) | Canonical current-state audit and minimal re-entry repair | Зафиксированы #65–#67 RESULT previews без scientific promotion, science-first freeze, autonomy PARTIAL и scoped materialization debt. |
+| 2026-11 / 2026-12-04 review | [November diagnostic checkpoint](../02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md) | Инвентаризация ретроспективной диагностики | Идентичность артефактов проверена в ограниченном объёме; научная приёмка и clean Run All не установлены. |
 
 ## Когда создавать отдельную запись
 

@@ -3,14 +3,38 @@ title: "CEF Dy — Project Control"
 type: project_control
 project_id: CEF-Dy
 status: active
-version: "5.2"
-updated: 2026-11-14
+version: "5.3"
+updated: 2026-12-04
 control_chat: "00 - Project Control"
 ---
 
 # CEF Dy — Project Control
 
-## Current Project Control checkpoint (2026-10-13)
+## Project Control re-entry (2026-12-04)
+
+Assessed canonical input HEAD: `19dcfdd63c76ea9becc045cc5708bc98f335420b`.
+Приоритет экспериментальной проверки из §12.1 сохранён. См.
+[November diagnostic checkpoint](../02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md)
+и [freshness / scoped debt](CANONICAL_STATE_FRESHNESS.yaml).
+
+### Локальное выполнение длительных расчётов
+
+Длительные численные задачи пользователь запускает в своём VS Code:
+документированная Python CLI или явно вызванный notebook. Work-чаты готовят
+и рецензируют код, конфигурации и notebook и проводят только короткие
+ограниченные технические проверки. Запущенный локальный процесс не зависит
+от чата/API: бюджет, очередь, ограниченные повторы, seeds, workers, checkpoint,
+resume, логи и итоговый отчёт заданы до запуска. Notebook по умолчанию читает
+готовые результаты, а не запускает полную подгонку.
+
+Ledger различает `INSTRUCTED`, `CODE_READY`, `USER_LAUNCHED`, `FINISHED`,
+`REVIEWED`. Без локального receipt не отмечать `USER_LAUNCHED` или running;
+техническое завершение не является научной приёмкой. Существующее условное
+исключение W02 Phase B действует только для ретроспективного анализа по
+плану, замороженному до доступа к данным, и проверенным входам; это не общий допуск к
+holdout и не независимая валидация. Новых вычислительных допусков нет.
+
+## Historical Project Control checkpoint (2026-10-13)
 
 Canonical input HEAD: `45fcf89f5a2571d534da6cf3f70018d3de620d7e`.
 Science-first infrastructure freeze активен: infrastructure разрешена только
@@ -54,13 +78,13 @@ Operational refresh:
 <!-- AUTO:CONTROL_REENTRY:START -->
 # 5-minute re-entry
 
-**Сейчас.** Stage02R COMPLETED_WITH_LIMITATIONS. Stage03R около 38 meV: LEVEL_0 coverage, LEVEL_1 fixed-window null и LEVEL_2 experimental sensitivity установлены; LEVEL_3/LEVEL_4 не установлены. R3/R5/R7 - historical exploratory probes. Structure-A PAUSED; Stage03D suspended; exchange и 54-55 meV DEFERRED. #65/#66/#67 SUCCEEDED и опубликовали operational RESULT, но все три результата ожидают Project Control review и не повышены до ACCEPTED scientific truth. Science-first infrastructure freeze активен.
+**Сейчас.** Stage02R COMPLETED_WITH_LIMITATIONS. Stage03R около 38 meV: LEVEL_0 coverage, LEVEL_1 fixed-window null и LEVEL_2 experimental sensitivity установлены; LEVEL_3/LEVEL_4 не установлены. R3/R5/R7 - historical exploratory probes. Structure-A PAUSED; Stage03D suspended; exchange и 54-55 meV DEFERRED. #65/#66/#67 SUCCEEDED и опубликовали operational RESULT, но все три результата ожидают Project Control review и не повышены до ACCEPTED scientific truth. Science-first infrastructure freeze активен. November checkpoint фиксирует диагностику и provenance без scientific promotion.
 
 **Почему.** Quantitative forward comparison BLOCKED до experiment-specific TAIPAN resolution/acceptance и intensity-scale bridge. LEVEL_2 sensitivity не является physical upper limit или exclusion threshold; model rejection не установлено. #65 оставил основные discriminants unknown, #66 подтвердил weak/non-unique energy-only identifiability без доказательства отдельных basins, а #67 не восстановил новый primary full text.
 
 **Stage03R specifications.** [`STAGE03R-INFERENCE-SPEC`](../03_Protocols/STAGE03R_INFERENCE_SPEC_V1_0.md) и [`STAGE03R-IMPLEMENTATION-SPEC`](../03_Protocols/STAGE03R_IMPLEMENTATION_SPEC_V1_0.md) заморожены; implementation имеет статус `accepted`; Stage03R scientific execution не авторизована.
 
-**Следующий шаг.** Review #65/#66/#67, затем продолжать только bounded science-first ветви. #68 имеет local noncanonical implementation candidate, но не canonical и не deployed; его semantic RESULT READY_FOR_WKB_R1_IMPLEMENTATION не является deployment proof. Timer silent stall был boundedly recovered, после чего минимум три automatic cycles завершились exit=0; autonomy остаётся PARTIAL/DEGRADED, не STALLED и не PROVEN. Email fallback и live acceptance #70 не приняты production, 24-hour unattended soak не выполнен. Запрос ANSTO остаётся awaiting_response; McStas/RESTRAX production не авторизована.
+**Следующий шаг.** Review #65/#66/#67, затем продолжать только bounded science-first ветви. #68 имеет local noncanonical implementation candidate, но не canonical и не deployed; его semantic RESULT READY_FOR_WKB_R1_IMPLEMENTATION не является deployment proof. Октябрьский operational record фиксирует bounded timer recovery и минимум три automatic cycles с exit=0; последний записанный autonomy verdict PARTIAL/DEGRADED, не STALLED и не PROVEN. Это не новая проверка production. Email fallback и live acceptance #70 не приняты production, 24-hour unattended soak не выполнен. Запрос ANSTO остаётся awaiting_response; McStas/RESTRAX production не авторизована.
 
 **Следующий Work job.** Не назначен. Следующая scientific execution требует отдельного admission review и authorization.
 

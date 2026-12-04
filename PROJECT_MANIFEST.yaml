@@ -1,6 +1,6 @@
 project_id: CEF-Dy
 schema_version: '2.2'
-updated: '2026-10-13'
+updated: '2026-12-04'
 
 content_language: ru
 metadata_language: en
@@ -9,7 +9,7 @@ canonical_repository:
   provider: github
   repository: oregu93/cef-dy
   branch: main
-  assessed_head: 45fcf89f5a2571d534da6cf3f70018d3de620d7e
+  assessed_head: 19dcfdd63c76ea9becc045cc5708bc98f335420b
 
 authoritative:
   project_state: 00_Project/PROJECT_STATE.md
@@ -19,6 +19,7 @@ authoritative:
   infrastructure_baseline: 00_Project/INFRASTRUCTURE_BASELINE_V1.md
   current_state_audit: 02_Work_Checkpoints/CEF-WKB-CANONICAL-AUDIT-RECOVERY-2026-10-12/AUDIT_REPORT.md
   current_state_refresh: 02_Work_Checkpoints/CEF-WKB-CURRENT-STATE-REFRESH-2026-10-13/REFRESH_REPORT.md
+  november_diagnostic_checkpoint: 02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md
 
   evidence: 00_Project/EVIDENCE_REGISTER.yaml
   results: 00_Project/RESULT_REGISTER.yaml

@@ -3,12 +3,21 @@ title: "DyFeO3 — Project State"
 type: project_state
 project_id: CEF-Dy
 status: active
-version: "5.1"
-updated: 2026-10-12
+version: "5.2"
+updated: 2026-12-04
 review_status: working
 ---
 
 # DyFeO3 — Project State
+
+## November diagnostics (review checkpoint, 2026-12-04)
+
+См. [November diagnostic checkpoint](../02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md).
+Проверка инвентаря не принимает CFP или интервалы и не подтверждает чистый
+Run All. Научная граница принятого Stage03R r2 и review debt #65–#67 не изменены.
+W02 Phase B сохраняет только ранее предоставленное условное разрешение для
+ретроспективной работы по замороженному плану, без общего допуска к holdout
+и без заявления о независимом подтверждении.
 
 ## Science-first update (2026-10-12)
 
@@ -92,7 +101,7 @@ preregistered design assumption-transparent resolution sensitivity envelope.
 
 **Научная задача.** Определить воспроизводимый и физически интерпретируемый эффективный гамильтониан кристаллического поля Dy3+ в DyFeO3, согласованный прежде всего с энергиями и интенсивностями INS-переходов, а затем проверенный независимыми магнитными наблюдаемыми.
 
-**Текущий научный вопрос.** Какие выводы из опубликованных operational RESULT #65-#67 выдержат Project Control review и какой один bounded scientific successor оправдан, при сохранении unresolved TAIPAN resolution/acceptance и intensity-scale bridge?
+**Текущий научный вопрос.** Какие независимые экспериментальные проверки различают рабочие CEF-кандидаты при unresolved TAIPAN resolution/acceptance и intensity-scale bridge? Review operational RESULT #65-#67 остаётся открытым; November diagnostics не заменяют его и не меняют научную границу.
 
 **Stage03R.** [`STAGE03R-INFERENCE-SPEC`](../03_Protocols/STAGE03R_INFERENCE_SPEC_V1_0.md) и [`STAGE03R-IMPLEMENTATION-SPEC`](../03_Protocols/STAGE03R_IMPLEMENTATION_SPEC_V1_0.md) заморожены; implementation имеет статус `accepted`; Stage03R scientific execution не авторизована.
 
