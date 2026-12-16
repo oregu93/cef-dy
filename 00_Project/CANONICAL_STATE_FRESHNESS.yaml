@@ -177,7 +177,8 @@ known_gaps:
   - outbound email fallback is not production-accepted
   - 24-hour unattended autonomy soak is not completed
   - Stage03R r2 LEVEL_2 now indexed as EV-008/R-013; other checkpoint linkage remains to be reviewed
-  - October literature provenance materialization remains incomplete
+  - Literature registry has two admitted sources, one applied packet and sixteen unassessed search branches; reviewed corpus materialization remains incomplete
+  - Historical VALIDATION_REPORT.md has no tracked JSON companion; current full validator and runtime tests not executed
 
 do_not_do:
   - do_not_use_chat_memory_as_scientific_authority

@@ -57,6 +57,32 @@ D-015. Conditional matching does not establish a transition assignment.
   executed in this connector review. Existing historical validation report
   is not evidence of validation of the new commit.
 
+## Additional knowledge-base and verification debt
+
+The canonical literature registry has only two admitted sources
+(SRC-000001 and SRC-000002); the materialization log has one applied
+September packet, GAPS.yaml is empty, and all 16 search branches are OPEN
+with assessment_status not_assessed. This is a materialization deficit,
+not a conclusion that the literature is exhausted. Recover the existing
+reviewed corpus through the frozen literature packet workflow, starting
+with PCF methodology and decision-relevant DyFeO3 constraints. Do not
+allocate new source/evidence IDs or assert full-text review from citations
+alone. No literature records were promoted in this audit.
+
+The tracked VALIDATION_REPORT.md reports the historical schema 2.1 and
+links to an absent tracked VALIDATION_REPORT.json. No GitHub Actions
+workflow was found in the assessed tree. Existing validator scripts and
+tests are present, but their execution for the refreshed schema 2.2 was
+not demonstrated here. Connector checks verified scope, registry ID
+uniqueness, introduced registry links and selected readbacks; direct
+Git transport in the audit environment was unavailable (DNS). This
+does not invalidate the historical accepted results or establish a new
+production infrastructure verdict.
+
+The separate private custody follow-up rehashed the remaining PCF05
+CSV files and checked replay member manifests. Original receipts,
+full payload custody and independent backup are still not established.
+
 ## Next scientific action
 
 Receive and review notebook 06 outputs; evaluate shell composition, energy
