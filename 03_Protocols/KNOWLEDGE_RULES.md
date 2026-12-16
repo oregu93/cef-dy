@@ -2,8 +2,8 @@
 title: "CEF Dy — правила статусов знания"
 type: protocol
 status: active
-version: "2.1"
-updated: 2026-09-11
+version: "2.2"
+updated: 2026-12-16
 ---
 
 # Правила статусов знания
@@ -359,3 +359,18 @@ DISCOVER
 
 Престиж инструмента, проекта или сообщества сам по себе не является основанием
 для adoption.
+
+## 15. Conditioned models and exploratory populations
+
+- Conditioning a gap on a selected line is a model assumption, not independent
+  evidence for that level assignment. A reused fitted magnetic curve is a fit
+  observable, not an independent validation observable.
+- Separate nominal formal-charge PCM, finite-shell oxygen scaling and
+  charge-neutral full-lattice M1. A finite-shell truncation is not a converged
+  electrostatic lattice sum.
+- Separate global sampling, local sampling, optimization profiles and
+  stochastic chains; adaptive proposal counts are not posterior probabilities
+  or physical parameter-space volumes. Descriptive thresholds are not confidence
+  intervals unless calibrated under a justified statistical model.
+- Saved notebook outputs, code identity and technical QA are distinct from clean
+  independent Run All, complete provenance, and scientific acceptance.

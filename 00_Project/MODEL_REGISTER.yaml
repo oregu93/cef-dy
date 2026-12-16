@@ -1,5 +1,5 @@
 schema_version: "1.0"
-updated: "2026-09-01"
+updated: "2026-12-16"
 
 models:
 
@@ -90,3 +90,26 @@ models:
       Future microscopic treatment of short-range ligand-overlap
       contributions to the crystal field.
     current_scope: conceptual_reference_only
+
+  - id: MOD-PCM-OXYGEN-SHELL
+    name: Diagnostic oxygen-shell effective-charge PCM
+    class: structural_cef_model
+    status: exploratory
+    parent_model: MOD-PCM-FORMAL
+    purpose: >
+      Transparent native PCF baseline from historical CIF, with uniform scale
+      and optional separate O1/O2 contributions, conditioned on an INS line
+      and tested against magnetization and geometry changes.
+    parameters:
+      - common_charge_scale
+      - optional_O1_O2_ratio
+    can_establish:
+      - conditional sensitivity of levels and wavefunctions
+      - qualitative observable consistency within the specified shell
+    cannot_establish:
+      - neutral full-lattice M1 or literal ionic charges
+      - unique CEF assignment or independent magnetic validation after fitting
+      - converged electrostatic lattice sum
+      - final structural authority
+    limitation: Historical structure diagnostic only under D-015; not Stage03D reactivation.
+    source_checkpoint: 02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md

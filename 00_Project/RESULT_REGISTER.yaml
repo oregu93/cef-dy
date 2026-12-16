@@ -353,3 +353,43 @@
   - Проверять неизменяемый SHA-256 каталога и точные исходный код, конфигурацию и разделение.
   - Подготовить и рецензировать проект T-02R-05 до отдельного разрешения на исполнение.
   - Сохранить 18 holdout-сканов закрытыми; не заменять и не пересчитывать исключённый скан.
+
+- id: R-013
+  title: Stage03R r2 - accepted sensitivity and blocked model-to-TAIPAN bridge
+  type: experimental_sensitivity_diagnostic
+  status: reviewed
+  review_date: '2026-09-16'
+  provenance_status: partial
+  scope:
+    - Stage03R
+    - experimental_observable_sensitivity
+  statement: >
+    LEVEL_2 is established for the frozen 38 meV population; quantitative
+    forward visibility remains blocked, LEVEL_3/LEVEL_4 not established.
+    No model exclusion or physical upper limit follows automatically.
+  evidence:
+    - kind: checkpoint
+      source: 04_Results/Stage03R/STAGE03R-R2-SCIENTIFIC-CHECKPOINT-MATERIALIZATION-001/CHECKPOINT.yaml
+    - kind: scientific_review
+      source: 04_Results/Stage03R/STAGE03R-R2-SCIENTIFIC-CHECKPOINT-MATERIALIZATION-001/SCIENTIFIC_DECISION_TRAIL.md
+  limitations: >
+    Existing accepted checkpoint indexed on 2026-12-16, not recomputed.
+    Original execution evidence not independently reconstructed.
+  evidence_ids:
+    - EV-008
+
+- id: R-014
+  title: Native PyCrystalField exploratory structure-to-observable workflow
+  type: model_diagnostic
+  status: candidate
+  provenance_status: partial
+  statement: >
+    Saved notebook outputs support a staged historical-CIF PCM investigation
+    with conditional line matching, magnetization and structural sensitivity.
+    Exact unpublished results remain in the private review contour.
+  evidence:
+    - kind: checkpoint
+      source: 02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md
+  limitations: >
+    No clean independent Run All, final assignment, calibrated TAIPAN response,
+    independent magnetic validation or unique CEF Hamiltonian is established.

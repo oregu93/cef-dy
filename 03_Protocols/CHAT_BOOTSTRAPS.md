@@ -2,8 +2,8 @@
 title: "CEF Dy — вводные промпты для чатов"
 type: protocol
 status: active
-version: "3.7"
-updated: 2026-12-04
+version: "3.8"
+updated: 2026-12-16
 ---
 
 # Вводные промпты для чатов проекта
@@ -26,6 +26,19 @@ updated: 2026-12-04
 repository: oregu93/cef-dy
 branch: main
 ```
+
+## R10 exploratory notebook re-entry
+
+Read the December checkpoint linked from PROJECT_METADATA before continuing
+the native PCF lane. Explain each physical input, assumption and observable;
+prefer author-method calls and visible notebook cells over opaque batch IDs.
+Keep prior candidate IDs for comparison, not compulsory initial conditions.
+Do not equate a conditioned line with an assigned level, reused fitting data
+with independent validation, or numerical completion with scientific acceptance.
+Keep unpublished outputs private. Use exact source and installed-code identity,
+frame/sign/units, observation role and saved outputs. The notebook 06 CODE_READY
+record is not a new execution authorization. No Stage03D/holdout/production
+or exchange gate is relaxed. Existing authorized frozen tasks retain their scope.
 
 ## Canonical state freshness gate
 

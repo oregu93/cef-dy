@@ -89,3 +89,20 @@ application, а не posterior, не current/preferred candidate ensemble и н�
 Связь с `SU-000003` и `SU-000005` показывает, почему переходные тензоры и
 experiment-specific intensity bridge могут дать дополнительную
 дискриминацию, но сами по себе не гарантируют полной идентифицируемости.
+
+## Conditional fitting and sampling measures
+
+If all point charges are multiplied by one positive scale, the linear PCM
+Hamiltonian is multiplied by that scale. Energies rescale; spectral projectors
+and intrinsic transition strengths remain unchanged (apart from numerical
+basis choice inside degenerate subspaces). Fitting one excitation can therefore
+constrain an energy scale without determining new wavefunctions. Changing
+relative contributions can change both. A fitted energy or magnetic curve
+cannot serve as independent validation of the same model.
+
+A population assembled from global proposals, local proposals, profiles and
+optimizer/chain histories does not share a single sampling measure. Counts of
+acceptable points under a descriptive threshold do not estimate posterior
+probabilities, allowed parameter-space volume or interval coverage without an
+explicit statistical and sampling contract. The distinction is relevant to
+exploratory CEF landscape analysis; see [R10 checkpoint](../02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md).

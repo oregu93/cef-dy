@@ -1,8 +1,8 @@
 schema_version: 1
 record_id: CANONICAL-STATE-FRESHNESS-2026-10-13-001
 status: CURRENT_WITH_SCOPED_DEBT
-assessed_at: '2026-12-04'
-assessed_head: 19dcfdd63c76ea9becc045cc5708bc98f335420b
+assessed_at: '2026-12-16'
+assessed_head: 174712a13c2d5dcf2f5d0c00337548efb9cf58a0
 authority: PROJECT_CONTROL
 purpose: >
   Bind fresh re-entry to the exact canonical input HEAD while exposing scoped
@@ -24,6 +24,19 @@ freshness_semantics:
   UNKNOWN: >
     Freshness cannot be established from durable identities.
 
+december_r10_refresh:
+  record_path: 02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md
+  operational_projection: CURRENT_WITH_SCOPED_DEBT
+  accepted_scientific_boundary_changed: false
+  native_pcf_01_05: SAVED_OUTPUTS_INSPECTED
+  native_pcf_06: CODE_READY_OUTPUT_ABSENT
+  private_inventory: AUDIT_COPY_IDENTITIES_RECORDED
+  private_payload_custody: NOT_ESTABLISHED
+  original_full_run_receipts: PARTIAL
+  independent_backup: UNKNOWN
+  new_execution_authorized: false
+  full_kb_validation: NOT_RUN
+
 layers:
   scientific_core:
     status: CURRENT_WITH_UNMATERIALIZED_SUPPORT
@@ -38,7 +51,8 @@ layers:
       Issues #65-#67 published operational RESULT previews on the October baseline.
       They await Project Control review and do not establish LEVEL_3/LEVEL_4,
       promote 18.247 meV, activate exchange, or authorize new execution.
-      November diagnostics do not amend accepted Stage03R r2 or establish
+      December exploratory PCM and CS15 diagnostics are now indexed, but not
+      admitted as validated scientific results. November diagnostics do not amend accepted Stage03R r2 or establish
       accepted CFP, interval coverage, independent confirmation, or clean Run All.
   project_control:
     status: CURRENT_WITH_SCOPED_DEBT
@@ -134,6 +148,9 @@ gate:
   unrelated_stale_layer_blocks_independent_work: false
 
 materialization_debt:
+  - identity: R10-DECEMBER-EXPLORATORY-PAYLOADS
+    state: AUDIT_COPY_IDENTITIES_RECORDED_PRIVATE_PAYLOAD_CUSTODY_PENDING
+    decision_changing: potentially
   - identity: SCIENCE-FIRST-RESULT-REVIEW-65-67
     state: PENDING_PROJECT_CONTROL_REVIEW
     decision_changing: potentially
@@ -159,7 +176,7 @@ known_gaps:
   - scientific RESULT-to-successor production behavior is not live-proven
   - outbound email fallback is not production-accepted
   - 24-hour unattended autonomy soak is not completed
-  - Stage03R accepted checkpoints remain absent from central result/evidence indexes
+  - Stage03R r2 LEVEL_2 now indexed as EV-008/R-013; other checkpoint linkage remains to be reviewed
   - October literature provenance materialization remains incomplete
 
 do_not_do:

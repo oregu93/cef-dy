@@ -60,3 +60,5 @@ verified logical dataset identity
   current-state audit and minimal repair candidate.
 - [`CEF-WKB-CURRENT-STATE-REFRESH-2026-10-13`](CEF-WKB-CURRENT-STATE-REFRESH-2026-10-13/REFRESH_REPORT.md) —
   bounded operational refresh after timer recovery and RESULT publication.
+
+- [R10 December knowledge refresh](CEF-R10-2026-12-16-KB-REFRESH.md) -- current exploratory lane, custody scope and remaining review debt.

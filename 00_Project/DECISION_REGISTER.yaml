@@ -251,3 +251,18 @@
   date: '2026-09-22'
   source_design: STRUCTURE-A-OPTION-C-FORMALIZATION-DESIGN-BATCH-001
   prerequisite_review: STRUCTURE-A-FULLPROFAPP-PARSER-COMPATIBILITY-REVIEW-001
+
+- id: D-019
+  status: active
+  decision: >
+    For the exploratory native PCF lane, use readable structure-first notebooks
+    with explicit physical inputs and outputs; proceed from PCM to conditional
+    INS matching, magnetic comparison and minimal justified refinement before
+    free CFP fitting. Keep earlier CS15 searches as comparative material.
+  rationale: >
+    Separates physically interpretable assumptions from adaptive search
+    bookkeeping, reduces user time and preserves evidence/assignment separation.
+    Does not reopen Stage03D, override D-015, promote results or authorize
+    additional numerical execution.
+  date: '2026-12-16'
+  source_review: 02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md

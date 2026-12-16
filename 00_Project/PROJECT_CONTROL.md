@@ -3,12 +3,27 @@ title: "CEF Dy — Project Control"
 type: project_control
 project_id: CEF-Dy
 status: active
-version: "5.3"
-updated: 2026-12-04
+version: "5.4"
+updated: 2026-12-16
 control_chat: "00 - Project Control"
 ---
 
 # CEF Dy — Project Control
+
+## Project Control re-entry (2026-12-16)
+
+Assessed input HEAD: `174712a13c2d5dcf2f5d0c00337548efb9cf58a0`. См. [R10 checkpoint](../02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md).
+Активная exploratory ветвь - последовательные native PCF notebooks:
+CIF, PCM, INS conditioning, M(H), структура и сферы. Saved outputs 01--05
+получены; 06 подготовлен, результат не получен. Не начинать новую
+массовую кампанию без конкретного научного вопроса. Исторические
+структуры остаются diagnostic under D-015. Документационный refresh
+разрешён пользователем; новых numerical execution authorizations,
+raw/holdout access или publication permissions он не даёт.
+Текущая автономность, локальная Git-копия и backup не проверялись.
+Следующее действие - review сохранённых outputs notebook 06. Исторический
+review #65--#67 остаётся открытым.
+
 
 ## Project Control re-entry (2026-12-04)
 
@@ -78,13 +93,13 @@ Operational refresh:
 <!-- AUTO:CONTROL_REENTRY:START -->
 # 5-minute re-entry
 
-**Сейчас.** Stage02R COMPLETED_WITH_LIMITATIONS. Stage03R около 38 meV: LEVEL_0 coverage, LEVEL_1 fixed-window null и LEVEL_2 experimental sensitivity установлены; LEVEL_3/LEVEL_4 не установлены. R3/R5/R7 - historical exploratory probes. Structure-A PAUSED; Stage03D suspended; exchange и 54-55 meV DEFERRED. #65/#66/#67 SUCCEEDED и опубликовали operational RESULT, но все три результата ожидают Project Control review и не повышены до ACCEPTED scientific truth. Science-first infrastructure freeze активен. November checkpoint фиксирует диагностику и provenance без scientific promotion.
+**Сейчас.** Stage02R COMPLETED_WITH_LIMITATIONS; Stage03R LEVEL_2 established, LEVEL_3/LEVEL_4 absent. R10 exploratory native PCF notebooks 01--05 have saved outputs; 06 is CODE_READY, not executed on the available record. Stage03D suspended; Structure-A paused; exchange deferred. Adaptive CS15 and landscape material remains exploratory; scientific promotion absent.
 
 **Почему.** Quantitative forward comparison BLOCKED до experiment-specific TAIPAN resolution/acceptance и intensity-scale bridge. LEVEL_2 sensitivity не является physical upper limit или exclusion threshold; model rejection не установлено. #65 оставил основные discriminants unknown, #66 подтвердил weak/non-unique energy-only identifiability без доказательства отдельных basins, а #67 не восстановил новый primary full text.
 
 **Stage03R specifications.** [`STAGE03R-INFERENCE-SPEC`](../03_Protocols/STAGE03R_INFERENCE_SPEC_V1_0.md) и [`STAGE03R-IMPLEMENTATION-SPEC`](../03_Protocols/STAGE03R_IMPLEMENTATION_SPEC_V1_0.md) заморожены; implementation имеет статус `accepted`; Stage03R scientific execution не авторизована.
 
-**Следующий шаг.** Review #65/#66/#67, затем продолжать только bounded science-first ветви. #68 имеет local noncanonical implementation candidate, но не canonical и не deployed; его semantic RESULT READY_FOR_WKB_R1_IMPLEMENTATION не является deployment proof. Октябрьский operational record фиксирует bounded timer recovery и минимум три automatic cycles с exit=0; последний записанный autonomy verdict PARTIAL/DEGRADED, не STALLED и не PROVEN. Это не новая проверка production. Email fallback и live acceptance #70 не приняты production, 24-hour unattended soak не выполнен. Запрос ANSTO остаётся awaiting_response; McStas/RESTRAX production не авторизована.
+**Следующий шаг.** Получить и review outputs notebook 06, затем выбрать минимальный физически обоснованный successor. Не повторять массовые поиски без нового вопроса. Review #65-#67, custody and backup remain open. October autonomy record is historical PARTIAL/DEGRADED, no current production probe; #68/#70 and 24-hour soak not proven. ANSTO records and quantitative TAIPAN bridge remain open.
 
 **Следующий Work job.** Не назначен. Следующая scientific execution требует отдельного admission review и authorization.
 

@@ -2,7 +2,7 @@
 title: "CEF Dy — Research Logbook"
 type: logbook_index
 status: active
-updated: 2026-12-04
+updated: 2026-12-16
 format: hybrid
 ---
 
@@ -19,6 +19,8 @@ review; они не меняют scientific boundary автоматически.
 вопрос — какой bounded successor действительно следует из этих результатов,
 при сохранении unresolved resolution/acceptance и intensity-scale bridge.
 
+December R10: native PCF exploratory structure-to-observable workflow;
+notebook 06 review is next. See [December refresh](../02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md).
 Stage03D suspended; exchange deferred; raw/holdout unauthorized; Structure-A
 paused; McStas/RESTRAX production unauthorized.
 
@@ -37,6 +39,7 @@ paused; McStas/RESTRAX production unauthorized.
 | 2026-09-14 | [`LOG-2026-09-14-01`](entries/2026/2026-09-14_DyFeO3-XRD-campaign-recovery.md) | Восстановление DyFeO3 powder-XRD campaign | Восемь уникальных raw acquisitions и historical FullProf provenance нормализованы в private repo; historical structures не повышены до final authority. |
 | 2026-10-12 | [`CEF-WKB-CANONICAL-AUDIT-RECOVERY-2026-10-12`](../02_Work_Checkpoints/CEF-WKB-CANONICAL-AUDIT-RECOVERY-2026-10-12/AUDIT_REPORT.md) | Canonical current-state audit and minimal re-entry repair | Зафиксированы #65–#67 RESULT previews без scientific promotion, science-first freeze, autonomy PARTIAL и scoped materialization debt. |
 | 2026-11 / 2026-12-04 review | [November diagnostic checkpoint](../02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md) | Инвентаризация ретроспективной диагностики | Идентичность артефактов проверена в ограниченном объёме; научная приёмка и clean Run All не установлены. |
+| 2026-12-16 | [R10 refresh](entries/2026/2026-12-16_R10-knowledge-refresh.md) | Аудит и восстановление current state | Exploratory workflow indexed; accepted boundary unchanged. |
 
 ## Когда создавать отдельную запись
 

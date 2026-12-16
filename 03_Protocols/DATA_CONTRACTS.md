@@ -2,8 +2,8 @@
 title: "CEF Dy — контракты данных"
 type: protocol
 status: active
-version: "2.1"
-updated: 2026-09-02
+version: "2.2"
+updated: 2026-12-16
 ---
 
 # Контракты данных
@@ -551,3 +551,28 @@ EXP-TAIPAN-001:
 
 Один и тот же `dataset_id` должен сохраняться на разных машинах независимо
 от физического пути.
+
+## 12. Exploratory native PCF notebooks
+
+Use the existing checkpoint contract, not a separate orchestration system.
+For substantive results preserve: input CIF and derivative-data hashes; exact
+PCF/CFE source identity (distribution version and commit/archive provenance);
+signed local frame and field/moment convention; explicit ligand list, charges
+and shell cutoff; objective, observation roles, bounds, solver stop and saved
+outputs. Keep intrinsic dipole strengths separate from single-crystal projected
+intensities and detector counts. Use fixed-final-energy kinematics for TAIPAN
+when constructing a quantitative forward model. Report assumed resolution and
+background rather than presenting them as instrument-calibrated quantities.
+Separate independent validation data from fitted and reused data. Record
+technical completion, failed attempts and physical review independently.
+Unpublished numerical payloads remain in approved private custody.
+
+### Frame binding across historical and notebook work
+
+The frozen Stage03R frame (X,Y,Z) = (b,c,a) is not silently replaced by the
+native notebook local frame (x,y,z) = (b,-a,c). For geometric Cartesian
+components the passive mapping is (v_x,v_y,v_z) = (v_X,-v_Z,v_Y).
+This is a proper rotation, not a direct relabeling of Stevens coefficients.
+Transform Hamiltonians/operators and site tensors under their verified
+program conventions; verify field and physical moment signs separately.
+The Stage03R HKL contract stays in Pbnm. Record the frame with each model.

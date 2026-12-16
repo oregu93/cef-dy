@@ -4,8 +4,8 @@ type: project_index
 project_id: CEF-Dy
 status: active
 schema_version: "2.2"
-version: "5.4"
-updated: 2026-12-04
+version: "5.5"
+updated: 2026-12-16
 language_content: ru
 language_metadata: en
 ---
@@ -26,8 +26,14 @@ ChatGPT используется как рабочий научный интер
 
 ## Текущее canonical re-entry
 
+**Обновление 2026-12-16:** [R10 audit and refresh](02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md).
+Активная exploratory ветвь - native PyCrystalField structure-to-spectrum-to-M(H).
+Новые результаты не повышены до validated; принятая граница M03R сохранена.
+Неопубликованные numerical payloads остаются закрытыми.
+
+
 Assessed canonical input HEAD (не SHA этого документа):
-`19dcfdd63c76ea9becc045cc5708bc98f335420b`. Точная оценка актуальности и
+`174712a13c2d5dcf2f5d0c00337548efb9cf58a0`. Точная оценка актуальности и
 scoped debt находится в
 [CANONICAL_STATE_FRESHNESS](00_Project/CANONICAL_STATE_FRESHNESS.yaml), а
 полный read-only audit — в
@@ -76,7 +82,7 @@ CEF-гамильтониан содержит 15 независимых пара
 
 **Текущий этап.** `M03R` -- Stage03R - compatibility и sensitivity bridge (`LEVEL_2_established_LEVEL_3_blocked`).
 
-**Текущий научный вопрос.** Какие независимые экспериментальные проверки различают рабочие CEF-кандидаты при unresolved TAIPAN resolution/acceptance и intensity-scale bridge? Review operational RESULT #65-#67 остаётся открытым; November diagnostics не заменяют его и не меняют научную границу.
+**Текущий научный вопрос.** Какие физические свойства устойчивы при последовательном переходе от CIF к PCM, INS и M(H), и какие независимые наблюдаемые различают CEF-модели? Количественный TAIPAN bridge и review #65-#67 остаются открытыми.
 
 **Stage03R.** [`STAGE03R-INFERENCE-SPEC`](03_Protocols/STAGE03R_INFERENCE_SPEC_V1_0.md) и [`STAGE03R-IMPLEMENTATION-SPEC`](03_Protocols/STAGE03R_IMPLEMENTATION_SPEC_V1_0.md) заморожены; implementation имеет статус `accepted`; Stage03R scientific execution не авторизована.
 
@@ -105,13 +111,13 @@ CEF-гамильтониан содержит 15 независимых пара
 - LEVEL_3 model-to-TAIPAN quantitative bridge и LEVEL_4 model constraint.
 - Experiment-specific resolution/acceptance и absolute detector/monitor scale.
 
-**Следующий научный шаг.** `review_science_first_results_and_continue_boundedly`: Провести Project Control review опубликованных operational RESULT #65-#67 и выбрать не более одного обоснованного bounded scientific successor для каждой независимой ветви. Параллельно сохраняется ожидание архивных experiment-1296 setup/log/SICS records; McStas/RESTRAX production не авторизована.
+**Следующий научный шаг.** `review_native_pcf_coordination_shells`: Получить сохранённые outputs native PCF notebook 06, проверить эффект координационных сфер и необходимость следующего физического уточнения. Параллельно закрывать provenance debt и review #65-#67. Запрос ANSTO и количественный TAIPAN bridge остаются незакрытыми.
 
 **Дорожная карта.** Stage 02R — независимый повторный анализ TAIPAN → Stage 03R — CEF landscape и идентифицируемость → Stage 03D — совместное ограниченное моделирование энергий и интенсивностей → Stage 05 — независимая магнитная проверка → Последующая структурная и микроскопическая интерпретация.
 
 **Происхождение B-001.** [Научное рецензирование B-001](04_Results/Stage02R/W02-02R-B-001/SCIENTIFIC_REVIEW.md); [Замороженный каталог BF](04_Results/Stage02R/W02-02R-B-001/blind_feature_catalogue.yaml); [Контрольная запись B-001](02_Work_Checkpoints/W02-02R-B-001.md); [R-012](00_Project/RESULT_REGISTER.yaml); [EV-007](00_Project/EVIDENCE_REGISTER.yaml); [Активная замороженная спецификация C-001 v1.1](03_Protocols/STAGE02R_T02R05_C001_V1_1_CONFIRMATORY_MODEL_PREPARATION_SPEC.md); [canonical commit `21506b7`](https://github.com/oregu93/cef-dy/commit/21506b7df9eb8dc4b340aa6e19eb720e07329e8d).
 
-**Метаданные обновлены:** `2026-12-04`.
+**Метаданные обновлены:** `2026-12-16`.
 <!-- AUTO:README_STATUS:END -->
 
 

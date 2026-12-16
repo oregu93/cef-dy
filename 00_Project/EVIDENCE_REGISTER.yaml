@@ -198,3 +198,31 @@
     не установлены.
   validation_required:
   - Отдельно согласовать подтверждающую методику и разрешение на работу с резервными данными.
+
+- id: EV-008
+  type: experimental_observable_sensitivity
+  title: Stage03R r2 - 38 meV fixed-window experimental sensitivity
+  origin_type: experiment_derived
+  review_status: reviewed
+  provenance_status: partial
+  dataset_id: EXP-TAIPAN-001
+  review_date: '2026-09-16'
+  statement: >
+    Accepted Stage03R r2 establishes LEVEL_0 coverage, LEVEL_1 fixed-window
+    null and LEVEL_2 experimental-observable sensitivity on the frozen
+    21-scan population. LEVEL_3 and LEVEL_4 are not established.
+  value:
+    point_estimate: -9.263645033151e-05
+    standard_error: 3.839081288474e-05
+    zero_signal_expected_one_sided_95pct_sensitivity: 6.314726781508e-05
+    units: native_normalized_count_rate_excess
+  evidence:
+    - kind: artifact
+      source: 04_Results/Stage03R/STAGE03R-R2-SCIENTIFIC-CHECKPOINT-MATERIALIZATION-001/CHECKPOINT.yaml
+    - kind: scientific_review
+      source: 04_Results/Stage03R/STAGE03R-R2-SCIENTIFIC-CHECKPOINT-MATERIALIZATION-001/SCIENTIFIC_DECISION_TRAIL.md
+  result_id: R-013
+  limitations: >
+    Not a physical nonnegative signal upper limit or a model-rejection
+    threshold. Exact response/acceptance and detector/monitor scale unresolved.
+    Indexed 2026-12-16 from already accepted checkpoint, without reexecution.
