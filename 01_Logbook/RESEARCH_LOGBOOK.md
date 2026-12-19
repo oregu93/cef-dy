@@ -2,7 +2,7 @@
 title: "CEF Dy — Research Logbook"
 type: logbook_index
 status: active
-updated: 2026-12-16
+updated: 2026-12-20
 format: hybrid
 ---
 
@@ -20,7 +20,7 @@ review; они не меняют scientific boundary автоматически.
 при сохранении unresolved resolution/acceptance и intensity-scale bridge.
 
 December R10: native PCF exploratory structure-to-observable workflow;
-notebook 06 review is next. See [December refresh](../02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md).
+PCF06--14 completed exploratory review; thermodynamic constraint changes the next fitting priorities. See [PCF06--14 review](entries/2026/2026-12-20_R10-PCF-joint-external-review.md) and [December refresh](../02_Work_Checkpoints/CEF-R10-2026-12-16-KB-REFRESH.md).
 Stage03D suspended; exchange deferred; raw/holdout unauthorized; Structure-A
 paused; McStas/RESTRAX production unauthorized.
 
@@ -40,6 +40,8 @@ paused; McStas/RESTRAX production unauthorized.
 | 2026-10-12 | [`CEF-WKB-CANONICAL-AUDIT-RECOVERY-2026-10-12`](../02_Work_Checkpoints/CEF-WKB-CANONICAL-AUDIT-RECOVERY-2026-10-12/AUDIT_REPORT.md) | Canonical current-state audit and minimal re-entry repair | Зафиксированы #65–#67 RESULT previews без scientific promotion, science-first freeze, autonomy PARTIAL и scoped materialization debt. |
 | 2026-11 / 2026-12-04 review | [November diagnostic checkpoint](../02_Work_Checkpoints/CEF-R9-2026-12-03-NOVEMBER-DIAGNOSTIC.md) | Инвентаризация ретроспективной диагностики | Идентичность артефактов проверена в ограниченном объёме; научная приёмка и clean Run All не установлены. |
 | 2026-12-16 | [R10 refresh](entries/2026/2026-12-16_R10-knowledge-refresh.md) | Аудит и восстановление current state | Exploratory workflow indexed; accepted boundary unchanged. |
+
+| 2026-12-18--20 | [R10 PCF06--14](entries/2026/2026-12-20_R10-PCF-joint-external-review.md) | Native PCF direct joint fits and external-data review | Independent thermodynamic comparison exposes tension for low-gap single-ion models; retained alternatives, no final acceptance. |
 
 ## Когда создавать отдельную запись
 
