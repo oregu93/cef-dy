@@ -1,0 +1,2 @@
+# PCF19 autonomy — partial closure
+2026-12-21. The review cycle ended with outstanding archive/runtime QA and primary-source checks. Historical spectroscopy citations are not independent replications. Transverse susceptibility requires a basis-invariant interdoublet projector sum and consistent magnetic normalization before model acceptance. Retrospective validation and scenario sensitivity are not blind validation or confidence intervals. No new CFP optimization, explicit exchange term or accepted-state promotion. Detailed results and remaining gates recorded privately.
